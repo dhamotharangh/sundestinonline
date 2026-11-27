@@ -1,3 +1,15 @@
+# Handoff 2026-11-26 (late evening)
+
+State: everything is committed and pushed to main (last code commit 4b9c186). Live at https://ownervacation.rentals. Asset version is `?v=62`.
+
+Done: Laketown hero line (`site.hero.sub_strong` of `laketown_815` in `data/properties.js` and `data/properties_es.js`) now reads "Cross the street, open the gate and you are on the beach." / "Cruza la calle, abre la reja y ya estás en la playa." The subhead, the description paragraph and the nearby list still say "just across the street"; the owner has not asked to change them.
+
+Lesson (Cloudflare cache): the zone serves `.js` with a 4-hour edge cache keyed on the full URL. Never fetch an asset at its NEW `?v=` before the deploy has finished: the old file gets cached under the new version for 4 hours. After a push, poll `index.html` until it shows the new version, then check assets. If it happens anyway, bump the version again (done here, 61 to 62).
+
+Domains, checked 2026-11-26: sundestinonline.com now 301s to https://ownervacation.rentals/?p=sundestin_203 (the owner's Cloudflare step 1 below is DONE). www.ownervacation.rentals did not answer (connection failed), so step 2 below is still open. sundestinonline.com is being transferred from Squarespace to Namecheap (owner's screenshot, "Transfer will begin shortly"); nameservers stay on Cloudflare; any Squarespace email forwarding on that name ends with the transfer. The owner also holds ownervacation.com at Namecheap, not pointed anywhere as far as known; suggested a redirect to ownervacation.rentals, not decided.
+
+Copy drafted in chat for the owner (not on the site): a six-paragraph Destin listing description as HTML, with a suggested tighter last paragraph. The owner has not said where it goes.
+
 # Handoff 2026-11-15 (end of day)
 
 State: everything is committed and pushed to main (last code commit 778fa1f, 13:18). Live at https://ownervacation.rentals.
