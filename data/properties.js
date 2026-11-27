@@ -94,7 +94,7 @@ window.SDO_PROPERTIES = [
         title: "Gulf views from the 8th floor,",
         title2: "five pools below",
         sub: "A 1-bedroom, 2-bath condo at Laketown Wharf Resort, Panama City Beach FL, with a king bed, a bunk nook and a queen sleeper. Sleeps 6.",
-        sub_strong: "The beach is just across the street.",
+        sub_strong: "Cross the street, open the gate and you are on the beach.",
         sub2: "Laketown Wharf is a resort in itself: five pools, a splash pad, a lakefront boardwalk with restaurants, a fitness center and a putting green, with Pier Park and the Gulf minutes away."
       },
       location: { title: "In the middle of Panama City Beach" }

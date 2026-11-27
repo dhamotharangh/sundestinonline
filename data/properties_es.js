@@ -38,7 +38,7 @@ window.SDO_PROPERTIES_ES = {
         title: "Vistas al Golfo desde el piso 8,",
         title2: "cinco piscinas abajo",
         sub: "Condominio de 1 dormitorio y 2 baños en Laketown Wharf Resort, Panama City Beach FL, con cama king, rincón de literas y sofá cama queen. Capacidad para 6.",
-        sub_strong: "La playa está justo cruzando la calle.",
+        sub_strong: "Cruza la calle, abre la reja y ya estás en la playa.",
         sub2: "Laketown Wharf es un resort en sí mismo: cinco piscinas, zona de chapoteo, un paseo junto al lago con restaurantes, gimnasio y putting green, con Pier Park y el Golfo a minutos."
       },
       location: { title: "En pleno Panama City Beach" }
